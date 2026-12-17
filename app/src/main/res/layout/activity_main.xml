@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/cameraImage"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/image_24px"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/captureBtn"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:text="@string/capture_text"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/grey"
+        app:layout_constraintEnd_toEndOf="@+id/cameraImage"
+        app:layout_constraintStart_toStartOf="@+id/cameraImage"
+        app:layout_constraintTop_toBottomOf="@+id/cameraImage" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/ocr_text"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/captureBtn"
+        app:layout_constraintStart_toStartOf="@+id/captureBtn"
+        app:layout_constraintTop_toBottomOf="@+id/captureBtn" />
+
+    <TextView
+        android:id="@+id/resultTxt"
+        android:layout_width="370dp"
+        android:layout_height="280dp"
+        android:background="@drawable/border"
+        android:padding="20dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textAlignment="textStart"
+        android:scrollbars="vertical"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <Button
+        android:id="@+id/copyTxtBtn"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="@color/black"
+        android:text="@string/copy_text"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/resultTxt"
+        app:layout_constraintStart_toStartOf="@+id/resultTxt"
+        app:layout_constraintTop_toBottomOf="@+id/resultTxt" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
